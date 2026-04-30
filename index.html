@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thomas Dery — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Effects -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="orb orb--1"></div>
+  <div class="orb orb--2"></div>
+  <div class="orb orb--3"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">TD<span class="accent">.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li>
+          <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+            <span class="lang-toggle__option lang-toggle__option--active" data-lang="en">EN</span>
+            <span class="lang-toggle__divider">/</span>
+            <span class="lang-toggle__option" data-lang="es">ES</span>
+          </button>
+        </li>
+        <li><a href="#contact" class="btn btn--small" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__badge" data-animate="fade-up" data-i18n="hero.badge">Available for work</div>
+      <h1 class="hero__title" data-animate="fade-up" data-delay="100" data-i18n-html="hero.title">
+        Hi, I'm <span class="accent">Thomas Dery</span>
+      </h1>
+      <p class="hero__subtitle" data-animate="fade-up" data-delay="200">
+        Full Stack Developer
+      </p>
+      <p class="hero__description" data-animate="fade-up" data-delay="300" data-i18n-html="hero.description">
+        Building modern web applications with React, TypeScript, Next.js & Node.js.<br />
+        Based in Buenos Aires, Argentina.
+      </p>
+      <div class="hero__actions" data-animate="fade-up" data-delay="400">
+        <a href="#contact" class="btn btn--primary" data-i18n="hero.cta">Get in Touch</a>
+        <a href="#experience" class="btn btn--outline" data-i18n="hero.cta2">View My Work</a>
+      </div>
+    </div>
+    <div class="hero__scroll" data-animate="fade-up" data-delay="600">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">01</span>
+        <h2 class="section__title" data-i18n="about.title">About Me</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text" data-animate="fade-up" data-delay="100">
+          <p data-i18n-html="about.p1">
+            I'm a <strong>Full Stack Developer</strong> focused on building and improving digital products in fast-paced, product-driven environments. My experience started with a strong frontend focus, but over time I expanded into backend work as well, contributing across the full stack to deliver features, improve reliability, and support scalable product growth.
+          </p>
+          <p data-i18n-html="about.p2">
+            Beyond implementation, I'm especially interested in the <strong>engineering side of development</strong>: structuring solutions, applying solid development practices, thinking through architecture, and making pragmatic technical decisions that balance speed, quality, and long-term maintainability.
+          </p>
+          <p data-i18n-html="about.p3">
+            I also use <strong>AI-assisted workflows</strong> with tools like Claude Code to accelerate delivery, improve execution efficiency, support automated testing, and optimize task organization in complex projects.
+          </p>
+        </div>
+        <div class="about__stats" data-animate="fade-up" data-delay="200">
+          <div class="stat-card">
+            <span class="stat-card__number">2.5+</span>
+            <span class="stat-card__label" data-i18n="about.stat1">Years of Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">10+</span>
+            <span class="stat-card__label" data-i18n="about.stat2">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">1</span>
+            <span class="stat-card__label" data-i18n="about.stat3">University Degree</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">3</span>
+            <span class="stat-card__label" data-i18n="about.stat4">Companies</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section section--dark" id="experience">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">02</span>
+        <h2 class="section__title" data-i18n="exp.title">Experience</h2>
+      </div>
+      <div class="timeline">
+        <!-- Greelow -->
+        <div class="timeline__item" data-animate="fade-up">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role" data-i18n="exp.greelow.role">Full Stack Developer</h3>
+                <p class="timeline__company">Greelow</p>
+              </div>
+              <div class="timeline__meta">
+                <span class="timeline__date" data-i18n="exp.greelow.date">Aug 2024 — May 2026</span>
+                <span class="timeline__location">Buenos Aires, Argentina</span>
+              </div>
+            </div>
+            <ul class="timeline__list">
+              <li data-i18n="exp.greelow.li1">Integrate frontend and backend systems, ensuring seamless data flow and communication</li>
+              <li data-i18n="exp.greelow.li2">Develop new features to enhance application functionality and user experience across both client-side and server-side environments</li>
+              <li data-i18n="exp.greelow.li3">Identify and fix bugs to improve system stability and reliability, while optimizing performance, efficiency, and scalability</li>
+              <li data-i18n="exp.greelow.li4">Contributed to several web platforms, including a complex real estate management system with multi-role architecture and an event management application, working across frontend development, backend integrations, API implementations, and performance optimization</li>
+              <li data-i18n="exp.greelow.li5">Leveraged Claude Code in AI-assisted development workflows to accelerate implementation, support complex problem-solving, assist with automated testing, and optimize token usage through efficient prompting and task organization</li>
+            </ul>
+            <div class="timeline__tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Java</span>
+              <span class="tag">PHP</span>
+              <span class="tag">Tailwind CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Private Client -->
+        <div class="timeline__item" data-animate="fade-up">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role" data-i18n="exp.private.role">Web Application Developer</h3>
+                <p class="timeline__company" data-i18n="exp.private.company">Private Client</p>
+              </div>
+              <div class="timeline__meta">
+                <span class="timeline__date" data-i18n="exp.private.date">Feb 2023 — Sep 2023</span>
+                <span class="timeline__location">Buenos Aires, Argentina</span>
+              </div>
+            </div>
+            <ul class="timeline__list">
+              <li data-i18n="exp.private.li1">Developed new features in web applications</li>
+              <li data-i18n="exp.private.li2">Identified and resolved bugs and errors, enhancing software efficiency and performance</li>
+              <li data-i18n="exp.private.li3">Conducted tests and quality validations</li>
+            </ul>
+            <div class="timeline__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">C#</span>
+              <span class="tag">ASP .NET MVC</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aquaflex -->
+        <div class="timeline__item" data-animate="fade-up">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role" data-i18n="exp.aquaflex.role">Administrative Assistant</h3>
+                <p class="timeline__company">Aquaflex Argentina S.R.L</p>
+              </div>
+              <div class="timeline__meta">
+                <span class="timeline__date" data-i18n="exp.aquaflex.date">Feb 2021 — Feb 2023</span>
+                <span class="timeline__location">Buenos Aires, Argentina</span>
+              </div>
+            </div>
+            <ul class="timeline__list">
+              <li data-i18n="exp.aquaflex.li1">Preparation and management of financial documents</li>
+              <li data-i18n="exp.aquaflex.li2">Customer service and support</li>
+              <li data-i18n="exp.aquaflex.li3">Administrative and organizational support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">03</span>
+        <h2 class="section__title" data-i18n="skills.title">Skills & Tools</h2>
+      </div>
+      <div class="skills__grid">
+        <div class="skill-group" data-animate="fade-up">
+          <div class="skill-group__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          </div>
+          <h3 class="skill-group__title">Frontend</h3>
+          <div class="skill-group__items">
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Next.js</span>
+            <span class="skill-pill">Vue.js</span>
+            <span class="skill-pill">Tailwind CSS</span>
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-animate="fade-up" data-delay="100">
+          <div class="skill-group__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+          </div>
+          <h3 class="skill-group__title">Backend</h3>
+          <div class="skill-group__items">
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">PHP</span>
+            <span class="skill-pill">C#</span>
+            <span class="skill-pill">.NET</span>
+            <span class="skill-pill">SQL</span>
+            <span class="skill-pill">RESTful API</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-animate="fade-up" data-delay="200">
+          <div class="skill-group__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+          </div>
+          <h3 class="skill-group__title" data-i18n="skills.tools">Tools</h3>
+          <div class="skill-group__items">
+            <span class="skill-pill">Claude Code</span>
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">Postman</span>
+            <span class="skill-pill">Vercel</span>
+            <span class="skill-pill">Netlify</span>
+            <span class="skill-pill">Firebase</span>
+            <span class="skill-pill">Supabase</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-animate="fade-up" data-delay="300">
+          <div class="skill-group__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+          </div>
+          <h3 class="skill-group__title" data-i18n="skills.practices">Practices</h3>
+          <div class="skill-group__items">
+            <span class="skill-pill" data-i18n="skills.componentArch">Component Architecture</span>
+            <span class="skill-pill">Atomic Design</span>
+            <span class="skill-pill">SOLID</span>
+            <span class="skill-pill" data-i18n="skills.autoTesting">Automated Testing</span>
+            <span class="skill-pill">Clean Code</span>
+            <span class="skill-pill" data-i18n="skills.modularArch">Modular Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section section--dark" id="education">
+    <div class="container">
+      <div class="section__header" data-animate="fade-up">
+        <span class="section__tag">04</span>
+        <h2 class="section__title" data-i18n="edu.title">Education</h2>
+      </div>
+      <div class="education__grid">
+        <div class="edu-card" data-animate="fade-up">
+          <div class="edu-card__accent"></div>
+          <div class="edu-card__content">
+            <span class="edu-card__date" data-i18n="edu.up.date">2025 — Present</span>
+            <h3 class="edu-card__degree" data-i18n="edu.up.degree">Bachelor in Software Engineering</h3>
+            <p class="edu-card__school">Universidad de Palermo (UP)</p>
+            <p class="edu-card__detail" data-i18n="edu.up.detail">Specialization: Software Engineering</p>
+          </div>
+        </div>
+        <div class="edu-card" data-animate="fade-up" data-delay="100">
+          <div class="edu-card__accent"></div>
+          <div class="edu-card__content">
+            <span class="edu-card__date">2021 — 2024</span>
+            <h3 class="edu-card__degree" data-i18n="edu.utn.degree">Bachelor in Information Systems Engineering</h3>
+            <p class="edu-card__school">Universidad Tecnol&oacute;gica Nacional (UTN)</p>
+            <p class="edu-card__detail" data-i18n="edu.utn.detail">Specialization: Software Engineering</p>
+          </div>
+        </div>
+        <div class="edu-card" data-animate="fade-up" data-delay="200">
+          <div class="edu-card__accent"></div>
+          <div class="edu-card__content">
+            <span class="edu-card__date">2015 — 2020</span>
+            <h3 class="edu-card__degree" data-i18n="edu.ort.degree">Technical Bachelor's Degree in Industrial Design</h3>
+            <p class="edu-card__school">Escuelas T&eacute;cnicas ORT</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--contact" id="contact">
+    <div class="container">
+      <div class="contact__content" data-animate="fade-up">
+        <span class="section__tag">05</span>
+        <h2 class="contact__title" data-i18n="contact.title">Let's Work Together</h2>
+        <p class="contact__text" data-i18n-html="contact.text">
+          I'm always open to new opportunities and interesting projects.<br />
+          Feel free to reach out!
+        </p>
+        <div class="contact__links">
+          <a href="mailto:thomasdery03@gmail.com" class="contact__link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>thomasdery03@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/thomas-dery/" target="_blank" rel="noopener noreferrer" class="contact__link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            <span>linkedin.com/in/thomas-dery</span>
+          </a>
+          <a href="tel:+5491157243458" class="contact__link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>+54 9 11 5724 3458</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <span class="footer__logo">TD<span class="accent">.</span></span>
+      <p data-i18n="footer.rights">&copy; 2026 Thomas Dery. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
